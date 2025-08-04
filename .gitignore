@@ -1,0 +1,41 @@
+# Build Folders
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
+
+# ASP.NET Secret Manager
+*.secret
+
+# DotCover
+*.dotCover
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Dependency directories
+node_modules/
+packages/
+
+# Auto-generated files
+*.generated.cs
+*.dbmdl
+*.bak
+*.backup
+
+# IIS Express
+.vs/
